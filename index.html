@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="widht=device-widht, initial-scale=1.0">
+        <title>Portofolio</title>
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <header>
+            <nav class="navbar section-content">
+                <a href="#" class="nav-logo">
+                    <h2 class="logo-text">Tantri Indriyani</h2>
+                </a>
+                <ul class="nav-menu">
+                    <li class="nav-item">
+                        <a href="#home" class="nav-link">Home</a>
+                        </li>
+                        <li class="nav-item">
+                        <a href="#skill" class="nav-link">Skill</a>
+                        </li>
+                        <li class="nav-item">
+                        <a href="#gallery" class="nav-link">Gallery</a>
+                        </li>
+                        <li class="nav-item">
+                        <a href="#contact" class="nav-link">Contact</a>
+                    </li>
+                </ul>
+            </nav>
+        </header>
+        <main>
+            <section class="hero-section" id="home">
+                <div class="section-content">
+                    <div class="hero-details">
+                        <h2 class="title">Hello !</h2>
+                        <h3 class="subtitle">Saya adalah siswi kelas 10 di <b>SMKN 1 Maja</b>
+                            yang mengambil jurusan <b>Pengembangan Perangkat Lunak dan Gim</b></h3>
+                        <p class="description">Saya bersemangat dalam bidang teknologi dan pengembangan.web
+                            Saya telah membuat beberapa proyek menarik yang bisa Anda lihat di gallery.</p>
+                    </div>
+                    <div class="hero-image-wrapper">
+                        <img src="foto.jpeg" alt="Hero" class="hero-image">
+                    </div>
+                </div>
+            </section>
+            <section class="skill-section" id="skill">
+                        <marquee class="section-title"><h2>Skill</h2></marquee>
+                        <div class="section-content">
+                            <div class="slider-container swiper">
+                                <div class="slider-wrapper">
+                                    <ul class="skill-list swiper-wrapper">
+                                        <li class="skill swiper-slide">
+                                        <img src="html.jpg" alt="User" class="user-image">
+                                        </li>
+                                        <li class="skill swiper-slide">
+                                        <img src="css.jpg" alt="User" class="user-image">
+                                        </li>
+                                        <li class="skill swiper-slide">
+                                        <img src="js.jpg" alt="User" class="user-image">
+                                        </li>
+                                        <li class="skill swiper-slide">
+                                        <img src="word.jpg" alt="User" class="user-image">
+                                        </li>
+                                        <li class="skill swiper-slide">
+                                        <img src="canva.jpg" alt="User" class="user-image">
+                                        </li>
+                                        <li class="skill swiper-slide">
+                                        <img src="capcut.jpg" alt="User" class="user-image">
+                                        </li>
+                                    </ul>
+                                    <div class="swiper-slide-button swiper-pagination"></div>
+                                    <div class="swiper-slide-button swiper-button-prev"></div>
+                                    <div class="swiper-slide-button swiper-button-next"></div>
+                                </div>
+                            </div>
+                        </div>
+            </section>
+            <section class="gallery-section" id="gallery">
+                <h2 align="center" class="section-title">Gallery</h2>
+                <div class="section-content">
+                    <ul class="gallery-list">
+                        <li class="gallery-item">
+                            <img src="gallery1.png" alt="Gallery" class="gallery-image">
+                        </li>
+                        <li class="gallery-item">
+                            <img src="gallery2.png" alt="Gallery" class="gallery-image">
+                        </li>
+                        <li class="gallery-item">
+                            <img src="gallery3.png" alt="Gallery" class="gallery-image">
+                        </li>
+                        <li class="gallery-item">
+                            <img src="gallery4.png" alt="Gallery" class="gallery-image">
+                        </li>
+                        <li class="gallery-item">
+                            <img src="gallery5.png" alt="Gallery" class="gallery-image">
+                        </li>
+                        <li class="gallery-item">
+                            <img src="gallery6.png" alt="Gallery" class="gallery-image">
+                        </li>
+                    </ul>
+                </div>
+            </section>
+            <section class="contact-section" id="contact">
+                <h2 align="center" class="section-title">Contact</h2>
+                <div class="section-content" style="justify-content: center; margin-top: 2rem;">
+                        <form action="#" class="contact-form">
+                            <input type="text" placeholder="Your name" class="form-input" required>
+                            <input type="email" placeholder="Your email" class="form-input" required>
+                            <textarea placeholder="Your message" class="form-input" required></textarea>
+                            <button class="submit-button" onclick="alert('Pesan Anda Telah Terkirim!')">Submit</button>
+                        </form>
+                </div>
+            </section>
+            <footer class="footer-section">
+                <div class="section-content">
+                    <p class="copyright-text">@ 2025 Portofolio Tantri Indriyani</p>
+                </div>
+            </footer>
+        </main>
+        <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+        <script src="script.js"></script>
+    </body>
+</html>
